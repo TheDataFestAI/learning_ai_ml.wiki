@@ -12,11 +12,11 @@ Hope you will enjoy this work and best wishes for learning new skills. 👍
 
 ## Learning Resources:
 
-ID | Topic | Resource Links | Comments
-:--- | :---: | :--- | :---
-1 | Python (Basics) | https://github.com/TheDataFestAI/Learning_Resources/blob/main/learning_notebooks/learn_python_basics.ipynb | This is WIP
-2 | POC 1: CLV (Customer Life Cycle Value) analysis and prediction | https://github.com/TheDataFestAI/Learning_Resources/blob/main/learning_poc/poc1_ml_clv.ipynb | This is WIP
-3 | | | 
+ID | Topic Name | Topic Details | Resource Links | Comments
+:- | :---: | :--- | :--- | :---
+1 | Core Skill - Python | Python (Basics) | https://github.com/TheDataFestAI/Learning_Resources/blob/main/learning_notebooks/learn_python_basics.ipynb | This is WIP
+2 | POC 1 in AI/ML | CLV (Customer Life Cycle Value) analysis and prediction | https://github.com/TheDataFestAI/Learning_Resources/blob/main/learning_poc/poc1_ml_clv.ipynb | This is WIP
+3 | | | | 
 
 
 ## Other Quick Links:
