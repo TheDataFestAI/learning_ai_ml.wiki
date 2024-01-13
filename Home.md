@@ -6,7 +6,7 @@ In today's world, `Data Engineer, Data Analyst and AI/ML Engineer` is very fasci
 So, for this reason, `I have started this place to keep all the required learning resources to be available for the enthusiastic developers/coders without paying a single penny`.  
 
 
-Hope you will enjoy this work and best wishes for learning new skills. 👍 
+Hope you will enjoy this work and best wishes for learning new skills. 
 
 ***
 
