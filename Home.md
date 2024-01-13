@@ -1,4 +1,4 @@
-# Welcome to the Learning_Resources wiki!
+# Welcome to the Learning_AI_ML wiki!
 
 
 In today's world, `Data Engineer, Data Analyst and AI/ML Engineer` is very fascinating job. But to acquire the skills in these fields is not that much easy. Besides this, there are lots of more unorganized resources available in internet to learn these skillsets. Lots of them are free and few are paid. But the problem is that, as a beginner **we don't know, what to learn, where to learn and how to learn**.  
